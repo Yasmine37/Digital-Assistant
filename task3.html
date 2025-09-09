@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Digital Assistant</title>
+    <link rel="stylesheet" href="task3.css">
+  <script src="task3.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Digital Assistant</h1>
+    </header>
+    <main>
+        <div id="welcomeMessage"></div>
+        <section class="info">
+            <div class="time-box">
+                <h3>Current Time: <span id="currentTime"></span></h3>
+                <h3>Session Time: <span id="sessionTime"></span></h3>
+            </div>
+        </section>
+        <div id="extraSection" class="info-section">
+        <div class="info-box" id="browserInfo">
+            <h3>Browser Information</h3>
+            <p><strong>Browser:</strong> <span id="browserName"></span></p>
+            <p><strong>Status:</strong> <span id="browserStatus"></span></p>
+            <p><strong>Language:</strong> <span id="browserLanguage"></span></p>
+            <p><strong>Platform:</strong> <span id="browserPlatform"></span></p>
+        </div>
+        <div class="info-box" id="screenWindowInfo">
+            <h3>Screen & Window</h3>
+            <p><strong>Screen Size:</strong> <span id="screenSize"></span></p>
+            <p><strong>Window Size:</strong> <span id="windowSize"></span></p>
+            <p><strong>Available Space:</strong> <span id="availableSpace"></span></p>
+            <p><strong>Color Depth:</strong> <span id="colorDepth"></span></p>
+        </div>
+        </div>
+
+        <section class="buttons">
+            <button id="refreshBtn">Refresh Info</button>
+            <button id="showURLBtn">Show URL Info</button>
+            <button id="goBackBtn">Go Back</button>
+            <button id="browserStatsBtn">Browser Stats</button>
+        </section>
+    </main>
+
+    <div id="infoModal" class="modal hidden">
+        <div class="modal-content">
+            <button id="modalCloseBtn" class="popup-close-btn">&times;</button>
+            <h2 id="modalTitle"></h2>
+            <pre id="modalContent" class="popup-body"></pre>
+        </div>
+    </div>
+
+    <div id="namePrompt" class="modal">
+        <div class="modal-content">
+            <h2>Welcome to Digital Assistant</h2>
+            <input type="text" id="nameInput" placeholder="Enter your name">
+            <button id="submitName">Submit</button>
+        </div>
+    </div>
+
+    <script src="task3.js"></script>
+</body>
+
+</html>
